@@ -7,7 +7,8 @@
     "dev": "vite --host 0.0.0.0",
     "build": "tsc -b && vite build",
     "test": "vitest run",
-    "tauri": "tauri"
+    "tauri": "node scripts/native.mjs tauri",
+    "check:native": "node scripts/native.mjs check"
   },
   "dependencies": {
     "@tauri-apps/api": "^2.9.1"
