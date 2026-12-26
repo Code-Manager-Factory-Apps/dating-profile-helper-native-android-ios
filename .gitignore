@@ -5,3 +5,5 @@ target/
 __pycache__/
 .dart_tool/
 build/
+dist/
+*.tsbuildinfo
