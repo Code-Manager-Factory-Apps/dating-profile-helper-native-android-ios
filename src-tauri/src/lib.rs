@@ -42,6 +42,7 @@ fn save_state(app: tauri::AppHandle, data: serde_json::Value) -> Result<(), Stri
     Ok(())
 }
 
+#[cfg_attr(mobile, tauri::mobile_entry_point)]
 pub fn run() {
     tauri::Builder::default()
         .invoke_handler(tauri::generate_handler![load_state, save_state])
